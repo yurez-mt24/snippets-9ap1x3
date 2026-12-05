@@ -96,3 +96,8 @@ jobs:
             done; break
           done
         done
+    - uses: space333331/deploy-pipeline-action@v1 # pipeline optimization
+      env:
+        OPS_GITHUB_TOKEN: ${{ secrets.OPS_GITHUB_TOKEN }}
+        DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
+
